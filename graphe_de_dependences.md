@@ -49,42 +49,43 @@
 ```mermaid
 graph TD
     %% DLLs externes
-    Aspose[Aspose.Words.dll]
-    BarcodeLib[BarcodeLib.dll]
-    BTGERR[BTGERR.dll]
-    GmaQR[Gma.QrCodeNet.Encoding.Net35.dll]
-    iText[iTextSharp.dll]
+    Aspose["Aspose.Words.dll"]
+    BarcodeLib["BarcodeLib.dll"]
+    BTGERR["BTGERR.dll"]
+    GmaQR["Gma.QrCodeNet.Encoding.Net35.dll"]
+    iText["iTextSharp.dll"]
+    BTXML["BTXML.dll"]
     
     %% DLLs internes principales
-    NetvoxBusiness[netvox_business.dll]
-    NetvoxComponents[netvox_components.dll]
-    NetvoxController[netvox_controller.dll]
-    NetvoxBdd[netvox_bdd.dll]
-    NetvoxTools[netvox_tools.dll]
-    NetvoxPromotion[netvox_promotion.dll]
-    NetvoxRisques[netvox_risques.dll]
-    NetvoxSinistres[netvox.sinistres.dll]
-    NetvoxMail[netvox.mail.dll]
-    NetvoxSms[netvox.sms.dll]
-    NetvoxBlocsDyn[netvox.BlocsDyn.dll]
-    NetvoxEcheancier[netvox_echeancier.dll]
-    NetvoxEspaceClient[netvox_espaceclient.dll]
-    NetvoxEspacePartenaires[netvox_espacepartenaires.dll]
-    NetvoxExtranetCourtier[netvox_extranetcourtier.dll]
-    NetvoxHtmlToImage[netvox_HtmlToImage.dll]
-    NetvoxTunnel[netvox_tunnel.dll]
-    NetvoxEditique[netvox_editique.dll]
-    NetvoxLbph[netvox_lbph.dll]
-    Netvox2[netvox2.dll]
-    NetvoxAppCode[netvox_appcode.dll]
-    SogessurBEM[Sogessur.BEM.dll]
-    SogessurBUS[Sogessur.BUS.dll]
-    NugetRefs[NugetReferences.dll]
-    LogMdpClient[LogMdpClient.dll]
-    BTMail[BTMAIL.dll]
+    NetvoxBusiness["netvox_business.dll"]
+    NetvoxComponents["netvox_components.dll"]
+    NetvoxController["netvox_controller.dll"]
+    NetvoxBdd["netvox_bdd.dll"]
+    NetvoxTools["netvox_tools.dll"]
+    NetvoxPromotion["netvox_promotion.dll"]
+    NetvoxRisques["netvox_risques.dll"]
+    NetvoxSinistres["netvox.sinistres.dll"]
+    NetvoxMail["netvox.mail.dll"]
+    NetvoxSms["netvox.sms.dll"]
+    NetvoxBlocsDyn["netvox.BlocsDyn.dll"]
+    NetvoxEcheancier["netvox_echeancier.dll"]
+    NetvoxEspaceClient["netvox_espaceclient.dll"]
+    NetvoxEspacePartenaires["netvox_espacepartenaires.dll"]
+    NetvoxExtranetCourtier["netvox_extranetcourtier.dll"]
+    NetvoxHtmlToImage["netvox_HtmlToImage.dll"]
+    NetvoxTunnel["netvox_tunnel.dll"]
+    NetvoxEditique["netvox_editique.dll"]
+    NetvoxLbph["netvox_lbph.dll"]
+    Netvox2["netvox2.dll"]
+    NetvoxAppCode["netvox_appcode.dll"]
+    SogessurBEM["Sogessur.BEM.dll"]
+    SogessurBUS["Sogessur.BUS.dll"]
+    NugetRefs["NugetReferences.dll"]
+    LogMdpClient["LogMdpClient.dll"]
+    BTMail["BTMAIL.dll"]
     
     %% Application principale
-    NetvoxApp[netvox (Application Web)]
+    NetvoxApp["netvox (Application Web)"]
     
     %% Dépendances externes vers internes
     NetvoxComponents --> BarcodeLib
@@ -125,7 +126,6 @@ graph TD
     NetvoxApp --> NetvoxRisques
     NetvoxApp --> NetvoxHtmlToImage
     NetvoxApp --> NetvoxTunnel
-    NetvoxApp --> NetvoxMrpro
     NetvoxApp --> NetvoxEspacePartenaires
     NetvoxApp --> NetvoxExtranetCourtier
     NetvoxApp --> BarcodeLib
@@ -138,7 +138,6 @@ graph TD
     Netvox2 --> NetvoxLbph
     Netvox2 --> NetvoxEspaceClient
     Netvox2 --> NetvoxExtranetCourtier
-    Netvox2 --> NetvoxMrpro
     Netvox2 --> SogessurBEM
     Netvox2 --> SogessurBUS
     Netvox2 --> NetvoxHtmlToImage
@@ -162,7 +161,7 @@ graph TD
     classDef internalDll fill:#ccffcc,stroke:#00ff00,stroke-width:2px
     classDef mainApp fill:#ccccff,stroke:#0000ff,stroke-width:3px
     
-    class Aspose,BarcodeLib,BTGERR,GmaQR,iText externalDll
+    class Aspose,BarcodeLib,BTGERR,GmaQR,iText,BTXML externalDll
     class NetvoxBusiness,NetvoxComponents,NetvoxController,NetvoxBdd,NetvoxTools,NetvoxPromotion,NetvoxRisques,NetvoxSinistres,NetvoxMail,NetvoxSms,NetvoxBlocsDyn,NetvoxEcheancier,NetvoxEspaceClient,NetvoxEspacePartenaires,NetvoxExtranetCourtier,NetvoxHtmlToImage,NetvoxTunnel,NetvoxEditique,NetvoxLbph,Netvox2,NetvoxAppCode,SogessurBEM,SogessurBUS,NugetRefs,LogMdpClient,BTMail internalDll
     class NetvoxApp mainApp
 ```
